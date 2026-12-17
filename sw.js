@@ -1,9 +1,9 @@
 // Cafelyn Kasir: simpan file aplikasi di tablet supaya tetap bisa dibuka tanpa internet.
 // Naikkan angka VERSI setiap kali file aplikasi diubah.
-const VERSI = 'cafelyn-kasir-v2';
+const VERSI = 'cafelyn-kasir-v6';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable.png',
-  'fonts/Poppins-Regular.ttf', 'fonts/Poppins-Medium.ttf', 'fonts/Poppins-Bold.ttf'
+  'Poppins-Regular.ttf', 'Poppins-Medium.ttf', 'Poppins-Bold.ttf'
 ];
 
 self.addEventListener('install', e => {
